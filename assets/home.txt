@@ -1,0 +1,9 @@
+<h1>Harry Huang's Home Page</h1>
+<h2>A Brief Self-Introduction</h2>
+<p>Hello everyone! My name is Zicheng Huang, but you can also call me Harry, which is my English name. I come from Suzhou, China, which is a second-tier city adjacent to Shanghai. I am a junior from NYU Shanghai, and currently I am studying away at College of Art and Science of NYU. My intended major is Computer Science, and I am also pursuing a minor in Mathematics. Game-playing is one of my greatest hobbies, and in fact I spend most of my leisure time on playing different categories of games. I am also interested in designing games and editing videos. In this website, you can discover all about my game-playing and game-designing experiences.</p>
+<h2>Some Fun Facts about me</h2>
+<p>1. My English name was given by my English teacher in primary school, who was a crazy fan of Harry Potter series, but unfortunately I am not interested in fantasy fictions and thus have never read these books. 
+2. Despite the fact that I had spent much time on games, my game-playing skills are still extremely poor, especially for PVP games that have high demand for complex operations and quick reactions.
+3. I am a fan of Borussia Dortmund, but I have never watched any of its matches live since 5/27/2023 (People who understand what I am talking about should know the reason). I would prefer to watch clips and reports.</p>
+
+

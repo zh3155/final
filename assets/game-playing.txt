@@ -1,0 +1,17 @@
+<h1>All about my Game-Playing</h1>
+<h2>Plants Vs Zombies</h2>
+<p>Plants Vs Zombies, or PVZ in short, is one of my favorite games. As a popular tower defense game and arguably the most classic one, there are countless interesting little tricks and mechanisms hidden behind its seemingly simple structure. In fact, one of my greatest hobbies is to discover these tricks and mechanisms in order to create puzzles in the "I'm Zombie" mode and to solve puzzles created by others. Over the past five years, I have made over 20 puzzles and solved more than 100 puzzles. If you wonder how this work and are eager to learn more about it, you can subscribe my Bilibili account for more information. As an amateur video creator, I publish gaming videos on Bilibili every month, most of which are about PVZ, and has hitherto gained over 2k followers.</p>
+<h2>Japanese Mahjong</h2>
+<p>Japanese Mahjong is another game I enjoy playing very much. The rules of Japanese Mahjong are similar to most types of Mahjong: you win the game if you successfully collect specific combinations of Mahjong cubes. However, different from most types of Mahjong, which are bound to involve gambling, Japanese Mahjong is a pure competitive sport that maximizes the importance of strategies and intelligence while minimizes the influence of luck and money. The game rules are simple, but many skills of this game are extremely difficult to master, which is what makes Japanese Mahjong so addictive. There are many websites and applications that support Japanese Mahjong playing, among which my favorite platform is maj-soul. </p>
+<h2>Arknights</h2>
+<p>If I were asked to pick a mobile game I like best, Arknights would definitely be my first choice. It is a tactical tower defense and role-playing mobile game developed by Hypergryph. In this game, the player plays the role of commander, who collects and levels up different characters and control them to defend against enemies. This game works a bit like plants vs zombies, but much more complicated, due to the fact that there are hundreds of characters and thousands of different types of enemies, and that many innovative mechanics are adapted, creating myriads of possibilities and combinations. In a game mode called Integrated Strategies, it ingeniously integrates roguelike elements into original tower defense, which guarantees players brand-new experiences every time.</p>
+<h2>Steam Games</h2>
+<p>I have also purchased a lot of games on my Steam account. I will list five of my favorites as my recommendation, all of which are games that you can enjoy both alone and with your friends.
+  <ul>
+    <li>Factorio, a 2D sandbox game about building and maintaining automated factories on an alien planet.</li>
+    <li>Peak, a cooperative climbing and survival game, in which players utilize all the resources in the mountains to climb up to the peak.</li>
+    <li>Brotato, a fast-paced, top-down arena shooter and roguelite game.</li>
+    <li>The Binding of Isaac, a roguelike action-adventure indie game featuring ingenious synergies of different items in the game.</li>
+    <li>Deep Rock Galactic, a cooperative first-person shooter featuring exploring and destructing cave systems on different alien planets and defending against alien monsters.</li>
+  </ul>
+</p>
